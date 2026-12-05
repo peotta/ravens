@@ -1,4 +1,12 @@
-# Laboratório: Enviando e-mail via SMTP do Google (STARTTLS)
+# Laboratório 5: Enviando e-mail via SMTP do Google (STARTTLS)
+
+- **Instituição:** Universidade de Brasília (UnB)
+- **Departamento:** Departamento de Engenharia Elétrica (ENE)
+- **Grupo de pesquisa:** RAVENS (*Research Group on Advanced Vulnerabilities, Networks and Security*)
+- **Professor responsável:** Prof. Dr. Laerte Peotta de Melo
+- **Tema:** Sessão SMTP manual com STARTTLS, autenticação AUTH LOGIN e boas práticas de segurança
+
+---
 
 ## 0) Pré-requisitos
 

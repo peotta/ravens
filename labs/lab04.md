@@ -1,3 +1,12 @@
+# Laboratório 4: DNS com nslookup, dig e DNSSEC
+
+- **Instituição:** Universidade de Brasília (UnB)
+- **Departamento:** Departamento de Engenharia Elétrica (ENE)
+- **Grupo de pesquisa:** RAVENS (*Research Group on Advanced Vulnerabilities, Networks and Security*)
+- **Professor responsável:** Prof. Dr. Laerte Peotta de Melo
+- **Tema:** Resolução de nomes, registros DNS, consultas recursivas e iterativas, DNSSEC e DNS sobre TCP
+
+---
 
 ## Objetivos
 

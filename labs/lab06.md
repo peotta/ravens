@@ -1,5 +1,12 @@
+# Laboratório 6: PNETLab, guia essencial para instalação e uso
 
-# **PNETLab – Guia Essencial para Instalação e Uso**
+- **Instituição:** Universidade de Brasília (UnB)
+- **Departamento:** Departamento de Engenharia Elétrica (ENE)
+- **Grupo de pesquisa:** RAVENS (*Research Group on Advanced Vulnerabilities, Networks and Security*)
+- **Professor responsável:** Prof. Dr. Laerte Peotta de Melo
+- **Tema:** Instalação do PNetLab em máquina virtual ou servidor e criação do primeiro laboratório de redes
+
+---
 
 ## O que é o PNetLab?
 

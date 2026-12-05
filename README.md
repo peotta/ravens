@@ -45,10 +45,14 @@ O grupo atua na interseção entre **pesquisa acadêmica**, **formação de recu
 - [Pré‑requisitos](#pré-requisitos)
 - [Como usar](#como-usar)
 - [Laboratórios](#laboratórios)
-  - [Lab 1 - Enviando e‑mail via SMTP do Google](labs/lab-dns.md)
-  - [Lab - Criptografia Simétrica](labs/lab-simetrico.md)
-  - [Lab - Criptografia Assimétrica com OpenSSL](labs/lab-assimetrico.md)
-  - [Lab - DNS](#lab--dns)
+  - [Lab 1 - Criptografia Simétrica](labs/lab01.md)
+  - [Lab 2 - Criptografia Assimétrica, Assinaturas e Hash](labs/lab02.md)
+  - [Lab 3 - Criptografia Pós-Quântica com OpenSSL 3.5](labs/lab03.md)
+  - [Lab 4 - DNS](labs/lab04.md)
+  - [Lab 5 - SMTP do Google com STARTTLS](labs/lab05.md)
+  - [Lab 6 - PNETLab](labs/lab06.md)
+  - [Lab 7 - Kali Linux no VirtualBox](labs/lab07.md)
+  - [Lab 8 - Metasploitable 2 e exploração controlada](labs/lab08.md)
 - [Boas práticas & segurança](#boas-práticas--segurança)
 - [Referências recomendadas](#referências-recomendadas)
 - [Como contribuir](#como-contribuir)
@@ -66,17 +70,20 @@ Este repositório reúne **roteiros de laboratório** usados em disciplinas de g
 ## Estrutura do Repositório
 ```
 ravens/
-├── Lab1:Laboratório: Enviando e-mail via SMTP do Google.md
-├── Lab: Criptografia Simétrica.md
-├── Laboratório Criptografia Assimétrica com OpenSSL.md
-└── Lab:DNS.md
+├── labs/
+│   ├── lab01.md   Criptografia simétrica
+│   ├── lab02.md   Criptografia assimétrica, assinaturas e hash
+│   ├── lab03.md   Criptografia pós-quântica (OpenSSL 3.5)
+│   ├── lab04.md   DNS
+│   ├── lab05.md   SMTP com STARTTLS
+│   ├── lab06.md   PNETLab
+│   ├── lab07.md   Kali Linux no VirtualBox
+│   └── lab08.md   Metasploitable 2 e exploração controlada
+├── Kali/          Roteiro de níveis de práticas com o Kali (readme.md)
+└── docs/labs/     Site gerado automaticamente a partir de labs/
 ```
 
-Links diretos:
-- [SMTP/Gmail](Lab1%3ALaborat%C3%B3rio%3A%20Enviando%20e-mail%20via%20SMTP%20do%20Google.md)
-- [Criptografia Simétrica](Lab%3A%20Criptografia%20Sim%C3%A9trica.md)
-- [Criptografia Assimétrica com OpenSSL](Laborat%C3%B3rio%20Criptografia%20Assim%C3%A9trica%20com%20OpenSSL.md)
-- [DNS](Lab%3ADNS.md)
+Os roteiros também podem ser lidos no **visualizador web** (índice lateral, passos marcáveis, cópia de comandos e tema claro/escuro): <https://peotta.github.io/ravens/labs/>. O site é recompilado automaticamente a cada alteração em `labs/`, pelo fluxo `.github/workflows/labs.yml`, com o código do [lab-viewer](https://github.com/peotta/lab-viewer).
 
 ---
 
@@ -105,39 +112,75 @@ sudo apt update && sudo apt install -y openssl dnsutils python3
 
 ## Laboratórios
 
-### Lab 1 - Enviando e‑mail via SMTP do Google
-Arquivo: `Lab1:Laboratório: Enviando e-mail via SMTP do Google.md`
+### Lab 1 - Criptografia Simétrica com OpenSSL
+Arquivo: [`labs/lab01.md`](labs/lab01.md)
 
-**Objetivo:** compreender o fluxo SMTP autenticado (STARTTLS) e boas práticas no uso do Gmail.
+**Objetivo:** compreender os modos de operação do AES, a cifra autenticada e a integridade com HMAC.
 
-**Conteúdos:** criação de senha de app, handshake TLS, cabeçalhos SMTP, envio automatizado e verificação de autenticação.
-
----
-
-### Lab - Criptografia Simétrica
-Arquivo: `Lab: Criptografia Simétrica.md`
-
-**Objetivo:** compreender o uso de AES e modos de operação (CBC, GCM).
-
-**Conteúdos:** geração de chaves, IVs, PBKDF2, padding, integridade e riscos de reutilização de IV.
+**Conteúdos:** AES (ECB, CBC, CFB, OFB e CTR), ChaCha20, vetor de inicialização, AEAD, HMAC e desempenho.
 
 ---
 
-### Lab - Criptografia Assimétrica com OpenSSL
-Arquivo: `Laboratório Criptografia Assimétrica com OpenSSL.md`
+### Lab 2 - Criptografia Assimétrica, Assinaturas Digitais e Funções Hash
+Arquivo: [`labs/lab02.md`](labs/lab02.md)
 
-**Objetivo:** aplicar RSA e curvas elípticas em geração de chaves, assinatura e certificados.
+**Objetivo:** aplicar RSA, curvas elípticas e hash em cifragem, assinatura e acordo de chaves.
 
-**Conteúdos:** geração de chaves com `openssl genpkey`, assinatura/verificação, criação de CSR e certificado autoassinado.
+**Conteúdos:** RSA-OAEP, RSA-PSS, Ed25519, X25519, HKDF, cifragem híbrida e armazenamento de senhas.
 
 ---
 
-### Lab - DNS
-Arquivo: `Lab:DNS.md`
+### Lab 3 - Criptografia Pós-Quântica com OpenSSL 3.5
+Arquivo: [`labs/lab03.md`](labs/lab03.md)
+
+**Objetivo:** usar os algoritmos pós-quânticos padronizados pelo NIST diretamente no OpenSSL 3.5, sem fork nem provedor externo.
+
+**Conteúdos:** ML-KEM, ML-DSA e SLH-DSA, PKI de laboratório, TLS 1.3 híbrido (X25519MLKEM768) e comparação de custo em bytes com RSA e ECC.
+
+---
+
+### Lab 4 - DNS
+Arquivo: [`labs/lab04.md`](labs/lab04.md)
 
 **Objetivo:** compreender resolução de nomes e registros DNS, além de práticas seguras.
 
-**Conteúdos:** consultas com `dig`, TTL, DNSSEC, CAA, e segurança de servidores (zone transfer, amplification).
+**Conteúdos:** consultas com `nslookup` e `dig`, TTL, recursão e iteração, DNSSEC e DNS sobre TCP.
+
+---
+
+### Lab 5 - Enviando e-mail via SMTP do Google
+Arquivo: [`labs/lab05.md`](labs/lab05.md)
+
+**Objetivo:** compreender o fluxo SMTP autenticado (STARTTLS) e boas práticas no uso do Gmail.
+
+**Conteúdos:** senha de app, handshake TLS, cabeçalhos SMTP, envio manual e verificação de autenticação.
+
+---
+
+### Lab 6 - PNETLab
+Arquivo: [`labs/lab06.md`](labs/lab06.md)
+
+**Objetivo:** instalar o PNetLab e criar o primeiro laboratório de redes.
+
+**Conteúdos:** instalação em VM ou servidor, estrutura interna e uso básico da plataforma.
+
+---
+
+### Lab 7 - Instalação do Kali Linux no VirtualBox
+Arquivo: [`labs/lab07.md`](labs/lab07.md)
+
+**Objetivo:** preparar a máquina virtual Kali Linux usada nos laboratórios de segurança.
+
+**Conteúdos:** VirtualBox e Extension Pack, importação da imagem oficial, atualização de pacotes, conjuntos de ferramentas e *snapshots*.
+
+---
+
+### Lab 8 - Metasploitable 2 e Exploração Controlada
+Arquivo: [`labs/lab08.md`](labs/lab08.md)
+
+**Objetivo:** instalar um alvo intencionalmente vulnerável em rede isolada e explorá-lo de forma controlada.
+
+**Conteúdos:** disco `.vmdk` no VirtualBox, rede Host-Only, varredura com Nmap e exploração do `vsftpd 2.3.4` com Metasploit.
 
 ---
 
