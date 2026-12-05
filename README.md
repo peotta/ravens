@@ -11,7 +11,7 @@
 
 ## Grupo de Pesquisa RAVENS
 
-O **RAVENS - Research Group on Advanced Vulnerabilities, Networks and Security** é um grupo de pesquisa dedicado ao estudo avançado de **cibersegurança**, **redes de computadores**, **vulnerabilidades**, **defesa cibernética** e **análise de ameaças**.
+O **RAVENS - Research Group on Advanced Vulnerabilities, Networks and Security** é um grupo de pesquisa dedicado ao estudo avançado de **Cibersegurança**, **redes de computadores**, **vulnerabilidades**, **defesa cibernética** e **análise de ameaças**.
 
 O grupo atua na interseção entre **pesquisa acadêmica**, **formação de recursos humanos** e **aplicações práticas**, desenvolvendo estudos, projetos e experimentos nas seguintes áreas:
 
@@ -24,7 +24,7 @@ O grupo atua na interseção entre **pesquisa acadêmica**, **formação de recu
 
 ### Objetivos do RAVENS
 
-- Produzir pesquisa científica aplicada em cibersegurança;
+- Produzir pesquisa científica aplicada em Cibersegurança;
 - Formar alunos de graduação e pós-graduação em temas avançados;
 - Desenvolver soluções experimentais e provas de conceito;
 - Integrar ensino, pesquisa e extensão;

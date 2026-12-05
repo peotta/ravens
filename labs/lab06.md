@@ -10,7 +10,7 @@
 
 ## O que é o PNetLab?
 
-PNetLab é uma plataforma de virtualização voltada para redes e cibersegurança, semelhante ao EVE-NG, mas com foco em:
+PNetLab é uma plataforma de virtualização voltada para redes e Cibersegurança, semelhante ao EVE-NG, mas com foco em:
 
 - Suporte ampliado a imagens de dispositivos (Cisco, Fortinet, Palo Alto, Mikrotik, Linux, etc.)
     
@@ -79,7 +79,7 @@ Recomendado para:
 
 - Laboratórios complexos
     
-- Simulações pesadas em cibersegurança
+- Simulações pesadas em Cibersegurança
     
 
 Instalação é similar: boot pela ISO → seguir assistente → configurar rede.
